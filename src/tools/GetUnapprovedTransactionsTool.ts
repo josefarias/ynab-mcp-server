@@ -43,6 +43,8 @@ export async function execute(input: GetUnapprovedTransactionsInput, api: ynab.A
         approved: transaction.approved,
         account_name: transaction.account_name,
         payee_name: transaction.payee_name,
+        import_payee_name: transaction.import_payee_name,
+        import_payee_name_original: transaction.import_payee_name_original,
         category_name: transaction.category_name,
         transfer_account_id: transaction.transfer_account_id,
         transfer_transaction_id: transaction.transfer_transaction_id,

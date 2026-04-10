@@ -64,6 +64,8 @@ export async function execute(input, api) {
             cleared: txn.cleared,
             account_name: txn.account_name,
             payee_name: txn.payee_name,
+            import_payee_name: txn.import_payee_name,
+            import_payee_name_original: txn.import_payee_name_original,
             category_name: txn.category_name,
             flag_color: txn.flag_color,
             transfer_account_id: txn.transfer_account_id,

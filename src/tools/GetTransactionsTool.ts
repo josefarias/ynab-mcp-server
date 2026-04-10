@@ -52,6 +52,8 @@ interface TransactionData {
   cleared: string;
   account_name?: string | null;
   payee_name?: string | null;
+  import_payee_name?: string | null;
+  import_payee_name_original?: string | null;
   category_name?: string | null;
   flag_color?: string | null;
   transfer_account_id?: string | null;
@@ -112,6 +114,8 @@ export async function execute(input: GetTransactionsInput, api: ynab.API) {
         cleared: txn.cleared,
         account_name: txn.account_name,
         payee_name: txn.payee_name,
+        import_payee_name: txn.import_payee_name,
+        import_payee_name_original: txn.import_payee_name_original,
         category_name: txn.category_name,
         flag_color: txn.flag_color,
         transfer_account_id: txn.transfer_account_id,
